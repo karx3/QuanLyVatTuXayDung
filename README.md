@@ -2,9 +2,9 @@
 
 ## Thành viên nhóm 18 – D19CNPM5
 
-1. Đỗ Xuân Nhất
-2. Vũ Đức Thanh
-3. Nguyễn Nhật Hoàng
+1. Đỗ Xuân Nhất – MSV: 24810310475 (Nhóm trưởng)
+2. Vũ Đức Thanh – MSV: 24810310487
+3. Nguyễn Nhật Hoàng – MSV: 24810310478
 
 ## Đề tài: Xây dựng hệ thống quản lý vật tư xây dựng
 
