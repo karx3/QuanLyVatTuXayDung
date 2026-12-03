@@ -1,6 +1,6 @@
 # Phần 1: Giới thiệu đề tài và thành viên
 
-## Thành viên nhóm 18 – D19CNPM5
+## Thành viên nhóm 4 – D19CNPM5
 
 1. Đỗ Xuân Nhất – MSV: 24810310475 (Nhóm trưởng)
 2. Vũ Đức Thanh – MSV: 24810310487
