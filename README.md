@@ -152,6 +152,4 @@ Chọn Tài khoản > Đăng xuất để trở về màn hình đăng nhập.
 
 # Phần 3: Kết luận
 
-Nhóm đã xây dựng phần mềm quản lý vật tư xây dựng với các chức năng chính phục vụ hoạt động của cửa hàng. Nội dung phân tích và thiết kế hệ thống được trình bày chi tiết trong báo cáo đồ án.
-
-Nhóm chúng em xin cảm ơn thầy đã hướng dẫn và mong nhận được góp ý để hoàn thiện bài làm.
+Nhóm đã hoàn thành dự án "Xây dựng hệ thống quản lý vật tư xây dựng" với các chức năng phục vụ hoạt động của cửa hàng. Nội dung phân tích và thiết kế hệ thống được trình bày chi tiết trong các file code và báo cáo trong word
